@@ -1,3 +1,5 @@
+<img src="sodium-serial-keys.svg" alt="sodium-serial-keys" width="120">
+
 # ![sodium-serial-keys](pages/public/assets/img/logo.png) sodium-serial-keys
 
 
